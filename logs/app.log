@@ -1,0 +1,261 @@
+2026-03-24 03:54:46 DEBUG [main] org.uiframework.listeners.RetryListener - RetryAnalyzer applied to test: testSwiggyOrderFlow
+2026-03-24 03:54:46 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.UtilExcel - Reading Excel from: C:\Users\HP\IdeaProjects\UIpractice/testdata/dat.xlsx | Sheet: Sheet1
+2026-03-24 03:54:47 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.UtilExcel - Rows (excluding header): 3 | Columns: 2
+2026-03-24 03:54:47 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.UtilExcel - Excel data loaded successfully: 3 test rows
+2026-03-24 03:54:47 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - ===== Setting up browser for test =====
+2026-03-24 03:54:47 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.PropertiesReader - Loading properties from: C:\Users\HP\IdeaProjects\UIpractice/src/main/resources/data.properties
+2026-03-24 03:54:47 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.PropertiesReader - Properties loaded successfully
+2026-03-24 03:54:47 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Initializing browser: chrome
+2026-03-24 03:54:50 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Browser launched successfully: chrome
+2026-03-24 03:54:50 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.PropertiesReader - Environment: qa | URL key: qa.url
+2026-03-24 03:54:50 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - Navigating to: https://www.swiggy.com/
+2026-03-24 03:54:52 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.test.SwiggyTest - ====== Starting Test: TC_01 | Food: briyani ======
+2026-03-24 03:54:52 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Searching for: briyani
+2026-03-24 03:54:52 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for visibility of: By.xpath: //div[text()='Search for restaurant, item or more']
+2026-03-24 03:54:56 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Element is visible: By.xpath: //div[text()='Search for restaurant, item or more']
+2026-03-24 03:54:58 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for visibility of: By.xpath: //input[@placeholder='Search for restaurants and food']
+2026-03-24 03:54:58 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Element is visible: By.xpath: //input[@placeholder='Search for restaurants and food']
+2026-03-24 03:54:58 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Search submitted for: briyani
+2026-03-24 03:54:58 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Clicking Add button on first search result
+2026-03-24 03:54:58 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Fluent waiting for: By.xpath: (//div[text()='Add'])[1]
+2026-03-24 03:55:19 WARN  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.listeners.RetryAnalyzer - Retrying test 'testSwiggyOrderFlow' — Attempt 1/2
+2026-03-24 03:55:19 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - ===== Tearing down browser after test =====
+2026-03-24 03:55:19 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Quitting browser and clearing ThreadLocal
+2026-03-24 03:55:19 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - ===== Setting up browser for test =====
+2026-03-24 03:55:19 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Initializing browser: chrome
+2026-03-24 03:55:21 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Browser launched successfully: chrome
+2026-03-24 03:55:21 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.PropertiesReader - Environment: qa | URL key: qa.url
+2026-03-24 03:55:21 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - Navigating to: https://www.swiggy.com/
+2026-03-24 03:55:21 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.test.SwiggyTest - ====== Starting Test: TC_01 | Food: briyani ======
+2026-03-24 03:55:21 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Searching for: briyani
+2026-03-24 03:55:21 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for visibility of: By.xpath: //div[text()='Search for restaurant, item or more']
+2026-03-24 03:55:24 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Element is visible: By.xpath: //div[text()='Search for restaurant, item or more']
+2026-03-24 03:55:25 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for visibility of: By.xpath: //input[@placeholder='Search for restaurants and food']
+2026-03-24 03:55:25 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Element is visible: By.xpath: //input[@placeholder='Search for restaurants and food']
+2026-03-24 03:55:25 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Search submitted for: briyani
+2026-03-24 03:55:25 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Clicking Add button on first search result
+2026-03-24 03:55:25 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Fluent waiting for: By.xpath: (//div[text()='Add'])[1]
+2026-03-24 03:55:46 WARN  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.listeners.RetryAnalyzer - Retrying test 'testSwiggyOrderFlow' — Attempt 2/2
+2026-03-24 03:55:46 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - ===== Tearing down browser after test =====
+2026-03-24 03:55:46 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Quitting browser and clearing ThreadLocal
+2026-03-24 03:55:47 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - ===== Setting up browser for test =====
+2026-03-24 03:55:47 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Initializing browser: chrome
+2026-03-24 03:55:48 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Browser launched successfully: chrome
+2026-03-24 03:55:48 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.PropertiesReader - Environment: qa | URL key: qa.url
+2026-03-24 03:55:48 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - Navigating to: https://www.swiggy.com/
+2026-03-24 03:55:49 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.test.SwiggyTest - ====== Starting Test: TC_01 | Food: briyani ======
+2026-03-24 03:55:49 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Searching for: briyani
+2026-03-24 03:55:49 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for visibility of: By.xpath: //div[text()='Search for restaurant, item or more']
+2026-03-24 03:55:52 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Element is visible: By.xpath: //div[text()='Search for restaurant, item or more']
+2026-03-24 03:55:53 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for visibility of: By.xpath: //input[@placeholder='Search for restaurants and food']
+2026-03-24 03:55:53 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Element is visible: By.xpath: //input[@placeholder='Search for restaurants and food']
+2026-03-24 03:55:53 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Search submitted for: briyani
+2026-03-24 03:55:53 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Clicking Add button on first search result
+2026-03-24 03:55:53 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Fluent waiting for: By.xpath: (//div[text()='Add'])[1]
+2026-03-24 03:56:14 ERROR [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.listeners.RetryAnalyzer - Test 'testSwiggyOrderFlow' failed after 2 retries — marking as FAILED
+2026-03-24 03:56:14 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.listeners.ScreenshotListener - Screenshot saved: C:\Users\HP\IdeaProjects\UIpractice\failure_screenshots\testSwiggyOrderFlow_24-03-2026_03-56-14.png
+2026-03-24 03:56:14 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - ===== Tearing down browser after test =====
+2026-03-24 03:56:14 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Quitting browser and clearing ThreadLocal
+2026-03-24 03:56:14 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - ===== Setting up browser for test =====
+2026-03-24 03:56:14 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Initializing browser: chrome
+2026-03-24 03:56:16 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Browser launched successfully: chrome
+2026-03-24 03:56:16 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.PropertiesReader - Environment: qa | URL key: qa.url
+2026-03-24 03:56:16 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - Navigating to: https://www.swiggy.com/
+2026-03-24 03:56:16 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.test.SwiggyTest - ====== Starting Test: TC_02 | Food: chicken briyani ======
+2026-03-24 03:56:16 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Searching for: chicken briyani
+2026-03-24 03:56:16 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for visibility of: By.xpath: //div[text()='Search for restaurant, item or more']
+2026-03-24 03:56:20 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Element is visible: By.xpath: //div[text()='Search for restaurant, item or more']
+2026-03-24 03:56:22 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for visibility of: By.xpath: //input[@placeholder='Search for restaurants and food']
+2026-03-24 03:56:22 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Element is visible: By.xpath: //input[@placeholder='Search for restaurants and food']
+2026-03-24 03:56:22 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Search submitted for: chicken briyani
+2026-03-24 03:56:22 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Clicking Add button on first search result
+2026-03-24 03:56:22 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Fluent waiting for: By.xpath: (//div[text()='Add'])[1]
+2026-03-24 03:56:43 WARN  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.listeners.RetryAnalyzer - Retrying test 'testSwiggyOrderFlow' — Attempt 1/2
+2026-03-24 03:56:43 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - ===== Tearing down browser after test =====
+2026-03-24 03:56:43 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Quitting browser and clearing ThreadLocal
+2026-03-24 03:56:44 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - ===== Setting up browser for test =====
+2026-03-24 03:56:44 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Initializing browser: chrome
+2026-03-24 03:56:45 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Browser launched successfully: chrome
+2026-03-24 03:56:45 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.PropertiesReader - Environment: qa | URL key: qa.url
+2026-03-24 03:56:45 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - Navigating to: https://www.swiggy.com/
+2026-03-24 03:56:45 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.test.SwiggyTest - ====== Starting Test: TC_02 | Food: chicken briyani ======
+2026-03-24 03:56:45 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Searching for: chicken briyani
+2026-03-24 03:56:45 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for visibility of: By.xpath: //div[text()='Search for restaurant, item or more']
+2026-03-24 03:56:49 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Element is visible: By.xpath: //div[text()='Search for restaurant, item or more']
+2026-03-24 03:56:50 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for visibility of: By.xpath: //input[@placeholder='Search for restaurants and food']
+2026-03-24 03:56:50 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Element is visible: By.xpath: //input[@placeholder='Search for restaurants and food']
+2026-03-24 03:56:50 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Search submitted for: chicken briyani
+2026-03-24 03:56:50 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Clicking Add button on first search result
+2026-03-24 03:56:50 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Fluent waiting for: By.xpath: (//div[text()='Add'])[1]
+2026-03-24 03:57:11 WARN  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.listeners.RetryAnalyzer - Retrying test 'testSwiggyOrderFlow' — Attempt 2/2
+2026-03-24 03:57:11 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - ===== Tearing down browser after test =====
+2026-03-24 03:57:11 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Quitting browser and clearing ThreadLocal
+2026-03-24 03:57:11 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - ===== Setting up browser for test =====
+2026-03-24 03:57:11 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Initializing browser: chrome
+2026-03-24 03:57:12 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Browser launched successfully: chrome
+2026-03-24 03:57:12 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.PropertiesReader - Environment: qa | URL key: qa.url
+2026-03-24 03:57:12 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - Navigating to: https://www.swiggy.com/
+2026-03-24 03:57:13 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.test.SwiggyTest - ====== Starting Test: TC_02 | Food: chicken briyani ======
+2026-03-24 03:57:13 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Searching for: chicken briyani
+2026-03-24 03:57:13 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for visibility of: By.xpath: //div[text()='Search for restaurant, item or more']
+2026-03-24 03:57:16 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Element is visible: By.xpath: //div[text()='Search for restaurant, item or more']
+2026-03-24 03:57:17 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for visibility of: By.xpath: //input[@placeholder='Search for restaurants and food']
+2026-03-24 03:57:17 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Element is visible: By.xpath: //input[@placeholder='Search for restaurants and food']
+2026-03-24 03:57:17 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Search submitted for: chicken briyani
+2026-03-24 03:57:17 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Clicking Add button on first search result
+2026-03-24 03:57:17 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Fluent waiting for: By.xpath: (//div[text()='Add'])[1]
+2026-03-24 03:57:38 ERROR [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.listeners.RetryAnalyzer - Test 'testSwiggyOrderFlow' failed after 2 retries — marking as FAILED
+2026-03-24 03:57:38 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.listeners.ScreenshotListener - Screenshot saved: C:\Users\HP\IdeaProjects\UIpractice\failure_screenshots\testSwiggyOrderFlow_24-03-2026_03-57-38.png
+2026-03-24 03:57:38 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - ===== Tearing down browser after test =====
+2026-03-24 03:57:38 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Quitting browser and clearing ThreadLocal
+2026-03-24 03:57:39 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - ===== Setting up browser for test =====
+2026-03-24 03:57:39 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Initializing browser: chrome
+2026-03-24 03:57:40 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Browser launched successfully: chrome
+2026-03-24 03:57:40 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.PropertiesReader - Environment: qa | URL key: qa.url
+2026-03-24 03:57:40 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - Navigating to: https://www.swiggy.com/
+2026-03-24 03:57:41 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.test.SwiggyTest - ====== Starting Test: TC_03 | Food: veg briyani ======
+2026-03-24 03:57:41 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Searching for: veg briyani
+2026-03-24 03:57:41 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for visibility of: By.xpath: //div[text()='Search for restaurant, item or more']
+2026-03-24 03:57:47 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Element is visible: By.xpath: //div[text()='Search for restaurant, item or more']
+2026-03-24 03:57:48 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for visibility of: By.xpath: //input[@placeholder='Search for restaurants and food']
+2026-03-24 03:57:48 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Element is visible: By.xpath: //input[@placeholder='Search for restaurants and food']
+2026-03-24 03:57:48 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Search submitted for: veg briyani
+2026-03-24 03:57:48 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Clicking Add button on first search result
+2026-03-24 03:57:48 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Fluent waiting for: By.xpath: (//div[text()='Add'])[1]
+2026-03-24 03:58:09 WARN  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.listeners.RetryAnalyzer - Retrying test 'testSwiggyOrderFlow' — Attempt 1/2
+2026-03-24 03:58:09 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - ===== Tearing down browser after test =====
+2026-03-24 03:58:09 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Quitting browser and clearing ThreadLocal
+2026-03-24 03:58:10 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - ===== Setting up browser for test =====
+2026-03-24 03:58:10 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Initializing browser: chrome
+2026-03-24 03:58:11 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Browser launched successfully: chrome
+2026-03-24 03:58:11 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.PropertiesReader - Environment: qa | URL key: qa.url
+2026-03-24 03:58:11 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - Navigating to: https://www.swiggy.com/
+2026-03-24 03:58:11 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.test.SwiggyTest - ====== Starting Test: TC_03 | Food: veg briyani ======
+2026-03-24 03:58:11 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Searching for: veg briyani
+2026-03-24 03:58:11 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for visibility of: By.xpath: //div[text()='Search for restaurant, item or more']
+2026-03-24 03:58:15 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Element is visible: By.xpath: //div[text()='Search for restaurant, item or more']
+2026-03-24 03:58:16 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for visibility of: By.xpath: //input[@placeholder='Search for restaurants and food']
+2026-03-24 03:58:16 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Element is visible: By.xpath: //input[@placeholder='Search for restaurants and food']
+2026-03-24 03:58:16 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Search submitted for: veg briyani
+2026-03-24 03:58:16 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Clicking Add button on first search result
+2026-03-24 03:58:16 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Fluent waiting for: By.xpath: (//div[text()='Add'])[1]
+2026-03-24 03:58:37 WARN  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.listeners.RetryAnalyzer - Retrying test 'testSwiggyOrderFlow' — Attempt 2/2
+2026-03-24 03:58:37 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - ===== Tearing down browser after test =====
+2026-03-24 03:58:37 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Quitting browser and clearing ThreadLocal
+2026-03-24 03:58:37 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - ===== Setting up browser for test =====
+2026-03-24 03:58:37 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Initializing browser: chrome
+2026-03-24 03:58:38 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Browser launched successfully: chrome
+2026-03-24 03:58:38 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.PropertiesReader - Environment: qa | URL key: qa.url
+2026-03-24 03:58:38 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - Navigating to: https://www.swiggy.com/
+2026-03-24 03:58:39 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.test.SwiggyTest - ====== Starting Test: TC_03 | Food: veg briyani ======
+2026-03-24 03:58:39 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Searching for: veg briyani
+2026-03-24 03:58:39 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for visibility of: By.xpath: //div[text()='Search for restaurant, item or more']
+2026-03-24 03:58:43 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Element is visible: By.xpath: //div[text()='Search for restaurant, item or more']
+2026-03-24 03:58:44 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for visibility of: By.xpath: //input[@placeholder='Search for restaurants and food']
+2026-03-24 03:58:44 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Element is visible: By.xpath: //input[@placeholder='Search for restaurants and food']
+2026-03-24 03:58:44 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Search submitted for: veg briyani
+2026-03-24 03:58:44 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Clicking Add button on first search result
+2026-03-24 03:58:44 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Fluent waiting for: By.xpath: (//div[text()='Add'])[1]
+2026-03-24 03:59:05 ERROR [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.listeners.RetryAnalyzer - Test 'testSwiggyOrderFlow' failed after 2 retries — marking as FAILED
+2026-03-24 03:59:05 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.listeners.ScreenshotListener - Screenshot saved: C:\Users\HP\IdeaProjects\UIpractice\failure_screenshots\testSwiggyOrderFlow_24-03-2026_03-59-05.png
+2026-03-24 03:59:05 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - ===== Tearing down browser after test =====
+2026-03-24 03:59:05 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Quitting browser and clearing ThreadLocal
+2026-03-24 04:15:05 DEBUG [main] org.uiframework.listeners.RetryListener - RetryAnalyzer applied to test: testSwiggyOrderFlow
+2026-03-24 04:15:05 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.UtilExcel - Reading Excel from: C:\Users\HP\IdeaProjects\UIpractice/testdata/dat.xlsx | Sheet: Sheet1
+2026-03-24 04:15:06 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.UtilExcel - Rows (excluding header): 3 | Columns: 2
+2026-03-24 04:15:06 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.UtilExcel - Excel data loaded successfully: 3 test rows
+2026-03-24 04:15:06 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - ===== Setting up browser for test =====
+2026-03-24 04:15:06 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.PropertiesReader - Loading properties from: C:\Users\HP\IdeaProjects\UIpractice/src/main/resources/data.properties
+2026-03-24 04:15:06 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.PropertiesReader - Properties loaded successfully
+2026-03-24 04:15:06 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Initializing browser: chrome
+2026-03-24 04:15:09 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Browser launched successfully: chrome
+2026-03-24 04:15:09 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.PropertiesReader - Environment: qa | URL key: qa.url
+2026-03-24 04:15:09 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - Navigating to: https://www.swiggy.com/
+2026-03-24 04:15:10 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.test.SwiggyTest - ====== Starting Test: TC_01 | Food: briyani ======
+2026-03-24 04:15:10 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Searching for: briyani
+2026-03-24 04:15:10 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for visibility of: By.xpath: //div[text()='Search for restaurant, item or more']
+2026-03-24 04:15:14 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Element is visible: By.xpath: //div[text()='Search for restaurant, item or more']
+2026-03-24 04:15:15 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for visibility of: By.xpath: //input[@placeholder='Search for restaurants and food']
+2026-03-24 04:15:15 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Element is visible: By.xpath: //input[@placeholder='Search for restaurants and food']
+2026-03-24 04:15:16 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Search submitted for: briyani
+2026-03-24 04:15:16 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Clicking Add button on first search result
+2026-03-24 04:15:16 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Fluent waiting for: By.xpath: (//div[text()='Add'])[2]
+2026-03-24 04:15:19 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for element to be clickable: By.xpath: //span[text()='Continue']
+2026-03-24 04:15:39 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - No restaurant conflict popup appeared — continuing normally
+2026-03-24 04:15:39 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for element to be clickable: By.xpath: //span[text()='Add Item to cart']
+2026-03-24 04:15:39 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Add Item to cart popup handled
+2026-03-24 04:15:39 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Navigating to cart
+2026-03-24 04:15:39 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for DOM presence of: By.cssSelector: a[href='/checkout']
+2026-03-24 04:15:39 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.JavaScriptUtil - Scrolling element into view
+2026-03-24 04:15:39 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for element to be clickable: By.cssSelector: a[href='/checkout']
+2026-03-24 04:15:40 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Cart opened
+2026-03-24 04:15:40 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Reading cart total text
+2026-03-24 04:15:40 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for visibility of: By.cssSelector: div[class='_2h0kv']
+2026-03-24 04:15:40 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Element is visible: By.cssSelector: div[class='_2h0kv']
+2026-03-24 04:15:40 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Cart total text: Bekal
+2026-03-24 04:15:40 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.test.SwiggyTest - Cart total text for TC_01: 'Bekal'
+2026-03-24 04:15:40 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.test.SwiggyTest - ====== Test PASSED: TC_01 | Cart shows: 'Bekal' ======
+2026-03-24 04:15:40 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - ===== Tearing down browser after test =====
+2026-03-24 04:15:40 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Quitting browser and clearing ThreadLocal
+2026-03-24 04:15:40 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - ===== Setting up browser for test =====
+2026-03-24 04:15:40 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Initializing browser: chrome
+2026-03-24 04:15:43 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Browser launched successfully: chrome
+2026-03-24 04:15:43 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.PropertiesReader - Environment: qa | URL key: qa.url
+2026-03-24 04:15:43 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - Navigating to: https://www.swiggy.com/
+2026-03-24 04:15:44 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.test.SwiggyTest - ====== Starting Test: TC_02 | Food: chicken briyani ======
+2026-03-24 04:15:44 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Searching for: chicken briyani
+2026-03-24 04:15:44 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for visibility of: By.xpath: //div[text()='Search for restaurant, item or more']
+2026-03-24 04:15:48 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Element is visible: By.xpath: //div[text()='Search for restaurant, item or more']
+2026-03-24 04:15:49 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for visibility of: By.xpath: //input[@placeholder='Search for restaurants and food']
+2026-03-24 04:15:49 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Element is visible: By.xpath: //input[@placeholder='Search for restaurants and food']
+2026-03-24 04:15:49 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Search submitted for: chicken briyani
+2026-03-24 04:15:49 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Clicking Add button on first search result
+2026-03-24 04:15:49 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Fluent waiting for: By.xpath: (//div[text()='Add'])[2]
+2026-03-24 04:15:51 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for element to be clickable: By.xpath: //span[text()='Continue']
+2026-03-24 04:16:12 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - No restaurant conflict popup appeared — continuing normally
+2026-03-24 04:16:12 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for element to be clickable: By.xpath: //span[text()='Add Item to cart']
+2026-03-24 04:16:12 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Add Item to cart popup handled
+2026-03-24 04:16:12 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Navigating to cart
+2026-03-24 04:16:12 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for DOM presence of: By.cssSelector: a[href='/checkout']
+2026-03-24 04:16:12 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.JavaScriptUtil - Scrolling element into view
+2026-03-24 04:16:12 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for element to be clickable: By.cssSelector: a[href='/checkout']
+2026-03-24 04:16:12 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Cart opened
+2026-03-24 04:16:12 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Reading cart total text
+2026-03-24 04:16:12 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for visibility of: By.cssSelector: div[class='_2h0kv']
+2026-03-24 04:16:13 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Element is visible: By.cssSelector: div[class='_2h0kv']
+2026-03-24 04:16:13 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Cart total text: Bekal
+2026-03-24 04:16:13 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.test.SwiggyTest - Cart total text for TC_02: 'Bekal'
+2026-03-24 04:16:13 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.test.SwiggyTest - ====== Test PASSED: TC_02 | Cart shows: 'Bekal' ======
+2026-03-24 04:16:13 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - ===== Tearing down browser after test =====
+2026-03-24 04:16:13 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Quitting browser and clearing ThreadLocal
+2026-03-24 04:16:14 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - ===== Setting up browser for test =====
+2026-03-24 04:16:14 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Initializing browser: chrome
+2026-03-24 04:16:15 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Browser launched successfully: chrome
+2026-03-24 04:16:15 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.PropertiesReader - Environment: qa | URL key: qa.url
+2026-03-24 04:16:15 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - Navigating to: https://www.swiggy.com/
+2026-03-24 04:16:16 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.test.SwiggyTest - ====== Starting Test: TC_03 | Food: veg briyani ======
+2026-03-24 04:16:16 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Searching for: veg briyani
+2026-03-24 04:16:16 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for visibility of: By.xpath: //div[text()='Search for restaurant, item or more']
+2026-03-24 04:16:19 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Element is visible: By.xpath: //div[text()='Search for restaurant, item or more']
+2026-03-24 04:16:21 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for visibility of: By.xpath: //input[@placeholder='Search for restaurants and food']
+2026-03-24 04:16:21 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Element is visible: By.xpath: //input[@placeholder='Search for restaurants and food']
+2026-03-24 04:16:21 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Search submitted for: veg briyani
+2026-03-24 04:16:21 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Clicking Add button on first search result
+2026-03-24 04:16:21 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Fluent waiting for: By.xpath: (//div[text()='Add'])[2]
+2026-03-24 04:16:23 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for element to be clickable: By.xpath: //span[text()='Continue']
+2026-03-24 04:16:43 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - No restaurant conflict popup appeared — continuing normally
+2026-03-24 04:16:43 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for element to be clickable: By.xpath: //span[text()='Add Item to cart']
+2026-03-24 04:16:44 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Add Item to cart popup handled
+2026-03-24 04:16:44 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Navigating to cart
+2026-03-24 04:16:44 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for DOM presence of: By.cssSelector: a[href='/checkout']
+2026-03-24 04:16:44 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.JavaScriptUtil - Scrolling element into view
+2026-03-24 04:16:44 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for element to be clickable: By.cssSelector: a[href='/checkout']
+2026-03-24 04:16:44 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Cart opened
+2026-03-24 04:16:44 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Reading cart total text
+2026-03-24 04:16:44 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Waiting for visibility of: By.cssSelector: div[class='_2h0kv']
+2026-03-24 04:16:45 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.Utils.WaitHelperUtil - Element is visible: By.cssSelector: div[class='_2h0kv']
+2026-03-24 04:16:45 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.pages.SwiggyPage - Cart total text: Bekal
+2026-03-24 04:16:45 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.test.SwiggyTest - Cart total text for TC_03: 'Bekal'
+2026-03-24 04:16:45 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.test.SwiggyTest - ====== Test PASSED: TC_03 | Cart shows: 'Bekal' ======
+2026-03-24 04:16:45 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.base.BaseTest - ===== Tearing down browser after test =====
+2026-03-24 04:16:45 INFO  [TestNG-test-Swiggy Order Flow Tests-1] org.uiframework.driver.DriverManager - Quitting browser and clearing ThreadLocal

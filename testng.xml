@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  WHAT: testng.xml is the TestNG suite configuration file.
+  WHY:  Defines which tests to run, how many in parallel, and which listeners to attach.
+  HOW:  Maven Surefire Plugin reads this file and passes it to TestNG engine.
+
+  KEY CONCEPTS:
+    parallel="methods"  = Each @Test method runs in its own thread simultaneously.
+    thread-count="3"    = Maximum 3 tests running at the same time (adjust per machine CPU).
+    Listeners           = Global hooks applied to the entire suite — screenshot + retry.
+-->
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Swiggy Automation Suite" parallel="methods" thread-count="3">
+
+    <!--
+      WHAT: Listeners section registers global event handlers for the entire suite.
+      WHY:  ScreenshotListener fires on every failure. RetryListener injects retry logic.
+      NOTE: We list only UNIQUE listeners — your original had ScreenshotListener twice (bug fixed).
+    -->
+    <listeners>
+        <!-- WHAT: Captures screenshot on test failure and attaches it to Allure report. -->
+        <listener class-name="org.uiframework.listeners.ScreenshotListener"/>
+
+        <!-- WHAT: Applies RetryAnalyzer to all @Test methods — enables automatic retry on failure. -->
+        <listener class-name="org.uiframework.listeners.RetryListener"/>
+    </listeners>
+
+    <!--
+      WHAT: test element groups related test classes into one logical test block.
+      WHY:  You can have multiple <test> blocks to separate smoke vs regression, etc.
+    -->
+    <test name="Swiggy Order Flow Tests">
+        <classes>
+            <!--
+              WHAT: Tells TestNG to scan SwiggyTest for @Test methods.
+              WHY:  Only classes listed here are executed — unlisted classes are ignored.
+            -->
+            <class name="org.uiframework.test.SwiggyTest"/>
+        </classes>
+    </test>
+
+</suite>

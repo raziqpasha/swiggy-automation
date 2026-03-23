@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  WHAT: log4j2.xml configures the Log4j2 logging framework.
+  WHY:  Without this file, Log4j2 uses default settings and logs may not appear.
+  HOW:  Two appenders: ConsoleAppender (terminal) and FileAppender (rolling log file).
+        Loggers control which packages log at what level.
+-->
+<Configuration status="WARN">
+
+    <Appenders>
+
+        <!--
+          WHAT: ConsoleAppender writes log messages to System.out (terminal / Jenkins console).
+          WHY:  Real-time feedback during local runs and visible in Jenkins build logs.
+          PATTERN: timestamp [thread] LEVEL class - message
+        -->
+        <Console name="ConsoleAppender" target="SYSTEM_OUT">
+            <PatternLayout pattern="%d{HH:mm:ss.SSS} [%t] %-5level %logger{36} - %msg%n"/>
+        </Console>
+
+        <!--
+          WHAT: RollingFile writes logs to a file that rotates when it reaches 10MB.
+          WHY:  Persistent log file lets you review what happened after the test run finishes.
+          filePattern: Old logs are renamed and gzip-compressed automatically.
+          max="5"     : Keeps only the last 5 rotated files — old ones are deleted.
+        -->
+        <RollingFile name="FileAppender"
+                     fileName="logs/app.log"
+                     filePattern="logs/app-%d{MM-dd-yyyy}-%i.log.gz">
+            <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss} %-5level [%t] %logger{36} - %msg%n"/>
+            <Policies>
+                <SizeBasedTriggeringPolicy size="10MB"/>
+            </Policies>
+            <DefaultRolloverStrategy max="5"/>
+        </RollingFile>
+
+    </Appenders>
+
+    <Loggers>
+
+        <!--
+          WHAT: Package-level logger for org.uiframework — captures DEBUG and above.
+          WHY:  Our framework classes are in org.uiframework — this enables detailed logging for them.
+          additivity="false": Prevents log messages from bubbling up to the Root logger (no duplicates).
+        -->
+        <Logger name="org.uiframework" level="DEBUG" additivity="false">
+            <AppenderRef ref="ConsoleAppender"/>
+            <AppenderRef ref="FileAppender"/>
+        </Logger>
+
+        <!--
+          WHAT: Root logger catches everything not matched by a specific Logger above.
+          WHY:  Third-party library logs (Selenium, TestNG) are captured at INFO level here.
+          level="INFO": Avoids verbose DEBUG noise from libraries we don't control.
+        -->
+        <Root level="INFO">
+            <AppenderRef ref="ConsoleAppender"/>
+        </Root>
+
+    </Loggers>
+
+</Configuration>
